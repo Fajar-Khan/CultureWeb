@@ -1,0 +1,36 @@
+/* Navbar Styling */
+.navbar {
+  width: 100%; /* Full width */
+  max-width: 1700px; /* Limit max width */
+  margin: 0 auto; /* Center align */
+  background-color: #800000; /* Dark red background */
+  padding: 15px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Navbar Links */
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  padding: 0;
+  margin: 0;
+}
+
+.navbar ul li {
+  display: inline;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+  transition: color 0.3s ease-in-out;
+}
+
+.navbar a:hover {
+  color: #ffcc00; /* Yellow on hover */
+}
